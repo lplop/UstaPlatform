@@ -17,22 +17,22 @@ Vatandaş talep oluşturur → uygun usta bulunur → iş emri oluşturulur → 
 
 Proje, **SOLID prensiplerine** uygun olarak çok projeli bir yapıda tasarlanmıştır:
 
-| Katman | Açıklama |
-|--------|-----------|
-| `UstaPlatform.Domain` | Temel varlık sınıfları (Usta, Vatandaş, Talep, İşEmri, Rota, Çizelge) |
-| `UstaPlatform.Abstractions` | Ortak arayüzler (IPricingRule, IRepository vb.) |
-| `UstaPlatform.Pricing` | Fiyat kuralları (HaftaSonuEkUcreti, AcilCagri vb.) |
-| `UstaPlatform.Infrastructure` | PricingEngine, veri erişimi ve yardımcı sınıflar |
-| `UstaPlatform.App` | Konsol uygulaması – sistemin ana çalışma akışı |
+| Katman                        | Açıklama                                                              |
+| ----------------------------- | --------------------------------------------------------------------- |
+| `UstaPlatform.Domain`         | Temel varlık sınıfları (Usta, Vatandaş, Talep, İşEmri, Rota, Çizelge) |
+| `UstaPlatform.Abstractions`   | Ortak arayüzler (IPricingRule, IRepository vb.)                       |
+| `UstaPlatform.Pricing`        | Fiyat kuralları (HaftaSonuEkUcreti, AcilCagri vb.)                    |
+| `UstaPlatform.Infrastructure` | PricingEngine, veri erişimi ve yardımcı sınıflar                      |
+| `UstaPlatform.App`            | Konsol uygulaması – sistemin ana çalışma akışı                        |
 
 ---
 
 ## ⚙️ Teknik Özellikler
 
-- **C# 12 / .NET 8** kullanılarak geliştirilmiştir.  
-- `init-only` özellikleriyle ID gibi alanlar sadece başlatma anında atanabilir.  
-- `Schedule` sınıfında `Indexer` kullanılarak `Schedule[DateOnly]` şeklinde erişim mümkündür.  
-- `Route` sınıfı, özel bir `IEnumerable<(int X, int Y)>` koleksiyonudur.  
+- **C# 12 / .NET 8** kullanılarak geliştirilmiştir.
+- `init-only` özellikleriyle ID gibi alanlar sadece başlatma anında atanabilir.
+- `Schedule` sınıfında `Indexer` kullanılarak `Schedule[DateOnly]` şeklinde erişim mümkündür.
+- `Route` sınıfı, özel bir `IEnumerable<(int X, int Y)>` koleksiyonudur.
 - Fiyat hesaplama **plug-in mimarisi** ile yapılır:  
   Yeni bir kural eklemek için sadece yeni bir `.dll` dosyasını `plugins` klasörüne bırakmak yeterlidir.
 
@@ -40,9 +40,9 @@ Proje, **SOLID prensiplerine** uygun olarak çok projeli bir yapıda tasarlanmı
 
 ## 🔌 Plug-in (Eklenti) Mimarisi
 
-1. Tüm fiyatlandırma kuralları `IPricingRule` arayüzünü uygular.  
-2. `PricingEngine`, belirtilen klasördeki tüm DLL’leri tarar.  
-3. Bulduğu her kuralı sırayla uygular:  
+1. Tüm fiyatlandırma kuralları `IPricingRule` arayüzünü uygular.
+2. `PricingEngine`, belirtilen klasördeki tüm DLL’leri tarar.
+3. Bulduğu her kuralı sırayla uygular:
    ```
    Toplam = TemelFiyat + Kural1 + Kural2 + ...
    ```
@@ -50,7 +50,7 @@ Proje, **SOLID prensiplerine** uygun olarak çok projeli bir yapıda tasarlanmı
    - `HaftaSonuEkUcreti.dll`
    - `AcilCagriUcreti.dll`
    - `LoyaltyDiscount.dll`  
-   gibi kurallar eklenebilir.
+     gibi kurallar eklenebilir.
 
 ---
 
@@ -58,9 +58,9 @@ Proje, **SOLID prensiplerine** uygun olarak çok projeli bir yapıda tasarlanmı
 
 **Adımlar:**
 
-1. Uygulama çalıştırılır.  
-2. `plugins` klasörüne yeni bir kural (örneğin `LoyaltyDiscountRule.dll`) eklenir.  
-3. Uygulama, bu yeni DLL’yi otomatik algılar.  
+1. Uygulama çalıştırılır.
+2. `plugins` klasörüne yeni bir kural (örneğin `LoyaltyDiscountRule.dll`) eklenir.
+3. Uygulama, bu yeni DLL’yi otomatik algılar.
 4. Konsol çıktısı örneği:
    ```
    UstaPlatform Demo Başlıyor...
@@ -75,9 +75,9 @@ Proje, **SOLID prensiplerine** uygun olarak çok projeli bir yapıda tasarlanmı
 
 ## 🧠 Öğrenilenler ve Deneyim
 
-- SOLID prensiplerinin pratikte nasıl uygulanacağı.  
-- Eklenti tabanlı mimaride bağımlılık tersine çevrimi (DIP).  
-- Reflection kullanarak dinamik sınıf yükleme.  
+- SOLID prensiplerinin pratikte nasıl uygulanacağı.
+- Eklenti tabanlı mimaride bağımlılık tersine çevrimi (DIP).
+- Reflection kullanarak dinamik sınıf yükleme.
 - Domain nesneleri ile genişletilebilir tasarım.
 
 ---
@@ -86,4 +86,4 @@ Proje, **SOLID prensiplerine** uygun olarak çok projeli bir yapıda tasarlanmı
 
 **Muhammet Emin Yılmaz**  
 Bilgisayar Mühendisliği  
-Arcadia Üniversitesi  
+Yozgat Bozok Üniversitesi
