@@ -1,0 +1,7 @@
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform\bin\Debug\UstaPlatform.exe.config
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform\bin\Debug\UstaPlatform.exe
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform\bin\Debug\UstaPlatform.pdb
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform\obj\Debug\UstaPlatform.csproj.AssemblyReference.cache
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform\obj\Debug\UstaPlatform.csproj.CoreCompileInputs.cache
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform\obj\Debug\UstaPlatform.exe
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform\obj\Debug\UstaPlatform.pdb

@@ -1,0 +1,10 @@
+# Visual Studio geçici klasörleri hariç tut
+.vs/
+bin/
+obj/
+Debug/
+Release/
+*.user
+*.suo
+*.db
+*.log

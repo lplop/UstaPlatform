@@ -1,0 +1,15 @@
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\bin\Debug\net8.0\UstaPlatform.Abstractions.deps.json
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\bin\Debug\net8.0\UstaPlatform.Abstractions.dll
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\bin\Debug\net8.0\UstaPlatform.Abstractions.pdb
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\bin\Debug\net8.0\UstaPlatform.Domain.dll
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\bin\Debug\net8.0\UstaPlatform.Domain.pdb
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.csproj.AssemblyReference.cache
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.AssemblyInfoInputs.cache
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.AssemblyInfo.cs
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.csproj.CoreCompileInputs.cache
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlat.5AE67FD0.Up2Date
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.dll
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\obj\Debug\net8.0\refint\UstaPlatform.Abstractions.dll
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.pdb
+C:\Users\eminy\Desktop\UstaPlatform\UstaPlatform.Abstractions\obj\Debug\net8.0\ref\UstaPlatform.Abstractions.dll

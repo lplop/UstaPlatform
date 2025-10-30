@@ -1,0 +1,80 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "UstaPlatform.App/1.0.0": {
+        "dependencies": {
+          "UstaPlatform.Abstractions": "1.0.0",
+          "UstaPlatform.Domain": "1.0.0",
+          "UstaPlatform.Infrastructure": "1.0.0",
+          "UstaPlatform.Pricing": "1.0.0"
+        },
+        "runtime": {
+          "UstaPlatform.App.dll": {}
+        }
+      },
+      "UstaPlatform.Abstractions/1.0.0": {
+        "dependencies": {
+          "UstaPlatform.Domain": "1.0.0"
+        },
+        "runtime": {
+          "UstaPlatform.Abstractions.dll": {}
+        }
+      },
+      "UstaPlatform.Domain/1.0.0": {
+        "runtime": {
+          "UstaPlatform.Domain.dll": {}
+        }
+      },
+      "UstaPlatform.Infrastructure/1.0.0": {
+        "dependencies": {
+          "UstaPlatform.Abstractions": "1.0.0",
+          "UstaPlatform.Domain": "1.0.0"
+        },
+        "runtime": {
+          "UstaPlatform.Infrastructure.dll": {}
+        }
+      },
+      "UstaPlatform.Pricing/1.0.0": {
+        "dependencies": {
+          "UstaPlatform.Abstractions": "1.0.0",
+          "UstaPlatform.Domain": "1.0.0"
+        },
+        "runtime": {
+          "UstaPlatform.Pricing.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UstaPlatform.App/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UstaPlatform.Abstractions/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UstaPlatform.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UstaPlatform.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UstaPlatform.Pricing/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
